@@ -10,7 +10,7 @@
   <a href="#license"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"></a>
   <a href="#features"><img src="https://img.shields.io/badge/PWA-Ready-brightgreen.svg" alt="PWA Ready"></a>
   <a href="#continuity-scope--audit"><img src="https://img.shields.io/badge/Continuity-Earth--616-red.svg" alt="Earth 616"></a>
-  <a href="#continuity-scope--audit"><img src="https://img.shields.io/badge/Checkpoint-October%202026-purple.svg" alt="Current Checkpoint"></a>
+  <a href="#continuity-scope--audit"><img src="https://img.shields.io/badge/Checkpoint-November%202026-purple.svg" alt="Current Checkpoint"></a>
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 >
 > The tracker uses **checklist entries** as its progress units. Some entries represent multiple individual issues when those issues form a single reading sequence or crossover block.
 >
-> Therefore, the checklist-entry count should **not** be interpreted as the total number of individual comic issues represented. The current data contains **5,455+ explicitly numbered issue references**, plus collected-edition/OGN rows whose underlying issues are not individually enumerated; this is intentionally shown as an issue-reference floor rather than a false exact unique-issue total.
+> Therefore, the checklist-entry count should **not** be interpreted as the total number of individual comic issues represented. The current data contains **5,460+ explicitly numbered issue references**, plus collected-edition/OGN rows whose underlying issues are not individually enumerated; this is intentionally shown as an issue-reference floor rather than a false exact unique-issue total.
 
 ---
 
@@ -60,7 +60,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | | Feature | Description |
 |---|---|---|
 | 📚 | **21 Chronological Volumes** | Follow the mutant timeline through major publishing eras. |
-| 🎯 | **593 Checklist Entries** | A broad completionist reading order covering mainline, side, and crossover material. |
+| 🎯 | **594 Checklist Entries** | A broad completionist reading order covering mainline, side, and crossover material. |
 | 🔀 | **Interleaved Crossovers** | Follow complicated events in a practical reading sequence. |
 | 🏷️ | **Context-Aware Labels** | Quickly identify main reading, optional material, guest appearances, specials, and other categories. |
 | 💾 | **Local Progress Tracking** | Mark entries as read and keep your progress automatically in your browser. |
@@ -80,10 +80,10 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | **Universe** | Earth-616 |
 | **Time Period** | 1963 – Present |
 | **Volumes** | 21 chronological volumes |
-| **Checklist Entries** | 593 sequence units |
-| **Publication Checkpoint** | November 19, 2026 |
+| **Checklist Entries** | 594 sequence units |
+| **Publication Checkpoint** | November 26, 2026 |
 
-**Audit checkpoint:** November 19, 2026. Includes verified November 18 publications: *DNX* #5 (event finale, following *X-Men* #41), *Tomb of Apocalypse* #4, *X-Orcists* #1, *Gambit: Wanted* #4, *Midnight X-Men* #2, *X-Men: Incursions* #1, and *Punisher* #10 (optional post-Big Guns companion). *X-Men: Incursions* and *Midnight X-Men* are alternate-continuity companion material, not Earth-616 core. The event jump-in/jump-out order remains intact. Distributor records show *Gambit: Wanted* #4, not #5, on November 18; future issues, facsimiles and reprints are excluded. **593 checklist entries; 5,455+ explicitly numbered issue references.**
+**Audit checkpoint:** November 26, 2026. Publications covered through November 25, 2026. Verified additions: *Jean Grey* (2026) #1 as a new post-DNX Earth-616 core entry; *Uncanny X-Men* (2024) #39; *Wolverine: Paradise* #2; *Gambit Gone* #3; and *Alien vs. X-Men* #3. *Gambit Gone* remains clearly labeled as an Earth-295/Earth-616 companion, while *Alien vs. X-Men* remains crossover companion material outside the Earth-616 core count. *X-Men Annual* #6 Facsimile Edition was excluded as a reprint; no future issues or duplicate printings were added. **594 checklist entries; 5,460+ explicitly numbered issue references.** Splash artwork is synchronized to the 594-entry count.
 
 ### Progress & Data Safety
 
@@ -114,7 +114,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 - Expanded Silver Age material
 - *Hidden Years* era material
 - Modern-era mutant titles
-- Current-era material through the October 2026 publication checkpoint
+- Current-era material through the November 2026 publication checkpoint
 
 > [!IMPORTANT]
 > **Completionist does not mean "every comic Marvel has ever published featuring a mutant."**
