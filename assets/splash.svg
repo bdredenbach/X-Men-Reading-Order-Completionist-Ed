@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="710" height="1536" viewBox="0 0 710 1536" role="img" aria-labelledby="title desc">
   <title id="title">The Ultimate X-Men Reading Order — Completionist Edition</title>
-  <desc id="desc">Launch artwork for the 594-entry, 21-volume Mutant Files archive.</desc>
+  <desc id="desc">Launch artwork for the 595-entry, 21-volume Mutant Files archive.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.88" y2="1"><stop stop-color="#15181d"/><stop offset=".48" stop-color="#0c0e11"/><stop offset="1" stop-color="#08090d"/></linearGradient>
     <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#df2444"/><stop offset="1" stop-color="#99182e"/></linearGradient>
@@ -26,7 +26,7 @@
     <text x="355" y="879" fill="#f1ecde" font-size="49" font-weight="800" letter-spacing="7">READING ORDER</text>
     <text x="355" y="928" fill="#c8bda3" font-size="27" letter-spacing="1">Completionist Edition</text>
     <line x1="260" y1="960" x2="450" y2="960" stroke="#c9a227" stroke-width="2"/>
-    <text x="355" y="1010" fill="#d9ad29" font-size="23" font-weight="800" letter-spacing="2">594 ENTRIES · 21 VOLUMES · 1963–PRESENT</text>
+    <text x="355" y="1010" fill="#d9ad29" font-size="23" font-weight="800" letter-spacing="2">595 ENTRIES · 21 VOLUMES · 1963–PRESENT</text>
     <text x="355" y="1453" fill="#c9bfa4" font-size="15" letter-spacing="6">OFFLINE EDITION</text>
     <text x="355" y="1482" fill="#6f7178" font-size="13" letter-spacing="5">MUTANT FILES ARCHIVE</text>
   </g>
