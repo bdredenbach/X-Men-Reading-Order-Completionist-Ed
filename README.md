@@ -60,7 +60,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | | Feature | Description |
 |---|---|---|
 | 📚 | **21 Chronological Volumes** | Follow the mutant timeline through major publishing eras. |
-| 🎯 | **596 Checklist Entries** | A broad completionist reading order covering mainline, side, and crossover material. |
+| 🎯 | **597 Checklist Entries** | A broad completionist reading order covering mainline, side, and crossover material. |
 | 🔀 | **Interleaved Crossovers** | Follow complicated events in a practical reading sequence. |
 | 🏷️ | **Context-Aware Labels** | Quickly identify main reading, optional material, guest appearances, specials, and other categories. |
 | 💾 | **Local Progress Tracking** | Mark entries as read and keep your progress automatically in your browser. |
@@ -80,10 +80,10 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | **Universe** | Earth-616 |
 | **Time Period** | 1963 – Present |
 | **Volumes** | 21 chronological volumes |
-| **Checklist Entries** | 596 sequence units |
-| **Publication Checkpoint** | December 10, 2026 |
+| **Checklist Entries** | 597 sequence units |
+| **Publication Checkpoint** | December 17, 2026 |
 
-**Audit checkpoint:** December 10, 2026. Publications covered through December 9, 2026. Verified additions: *Fugitive X-Force* #1 as a new post-DNX Earth-616 core entry; *X-Men* (2024) #42 as the direct DNX aftermath; *Gambit Gone* #4; and *Wade Wilson: Deadpool* #11. *Black Cat* (2025) #16–17 was added as optional mutant-adjacent companion reading after the December 9 issue made the Emma Frost/X-Men arc explicit; #16 is a catch-up from its verified November 11 publication. *Gambit Gone* remains clearly separated as an Earth-295/Earth-616 companion. *Marvel Winter Break Special 2026* #1 remains excluded until its December 30 on-sale date. No reprints, duplicate printings, or future issues were added. **596 checklist entries; 5,470+ explicitly numbered issue references.** Splash artwork is synchronized to the 596-entry count.
+**Audit checkpoint:** December 17, 2026. Publications covered through December 16, 2026. Added *Wolverine: Origin III – The Dark Age* #1 as optional historical Logan reading (1950s); extended *Uncanny X-Men* (2024) through #40, *Tomb of Apocalypse* through its #5 finale, *Midnight X-Men* through #3 as alternate-future companion reading, and *Gambit: Wanted* through #5 as earlier-era companion reading. Preserved existing checklist IDs and the December 9 additions. December 23 and 30 releases, facsimiles, reprints, and duplicate printings are excluded. **597 checklist entries; 5,470+ explicitly numbered issue references (conservative floor).** Splash artwork is synchronized to the 597-entry count.
 
 ### Progress & Data Safety
 
