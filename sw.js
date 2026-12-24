@@ -1,4 +1,4 @@
-const CACHE_NAME = "xmen-reading-order-v33";
+const CACHE_NAME = "xmen-reading-order-v34";
 
 const APP_SHELL = [
   "./",

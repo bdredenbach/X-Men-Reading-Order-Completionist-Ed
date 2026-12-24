@@ -51,7 +51,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 >
 > The tracker uses **checklist entries** as its progress units. Some entries represent multiple individual issues when those issues form a single reading sequence or crossover block.
 >
-> Therefore, the checklist-entry count should **not** be interpreted as the total number of individual comic issues represented. The current data contains **5,470+ explicitly numbered issue references**, plus collected-edition/OGN rows whose underlying issues are not individually enumerated; this is intentionally shown as an issue-reference floor rather than a false exact unique-issue total.
+> Therefore, the checklist-entry count should **not** be interpreted as the total number of individual comic issues represented. The current data contains **5,477+ explicitly numbered issue references**, plus collected-edition/OGN rows whose underlying issues are not individually enumerated; this is intentionally shown as an issue-reference floor rather than a false exact unique-issue total.
 
 ---
 
@@ -81,9 +81,9 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | **Time Period** | 1963 – Present |
 | **Volumes** | 21 chronological volumes |
 | **Checklist Entries** | 597 sequence units |
-| **Publication Checkpoint** | December 17, 2026 |
+| **Publication Checkpoint** | December 24, 2026 |
 
-**Audit checkpoint:** December 17, 2026. Publications covered through December 16, 2026. Added *Wolverine: Origin III – The Dark Age* #1 as optional historical Logan reading (1950s); extended *Uncanny X-Men* (2024) through #40, *Tomb of Apocalypse* through its #5 finale, *Midnight X-Men* through #3 as alternate-future companion reading, and *Gambit: Wanted* through #5 as earlier-era companion reading. Preserved existing checklist IDs and the December 9 additions. December 23 and 30 releases, facsimiles, reprints, and duplicate printings are excluded. **597 checklist entries; 5,470+ explicitly numbered issue references (conservative floor).** Splash artwork is synchronized to the 597-entry count.
+**Audit checkpoint:** December 24, 2026. Publications covered through December 23, 2026. Added [*X-Men* (2024) #43](https://prhcomics.com/book/?isbn=75960620920004311), placing #42–43 after the interleaved DNX finale, and [*X-Orcists* #2](https://prhcomics.com/book/?isbn=75960621451800211). [*Uncanny X-Men* (2024) #40](https://prhcomics.com/book/?isbn=75960620917004011) was already indexed; its verified on-sale date is December 23, not December 16. No additional alternate-reality companion, future issue, reprint, or duplicate printing was added. **597 checklist entries; 5,477+ explicitly numbered issue references (conservative floor).** The footer and splash both show 597 entries.
 
 ### Progress & Data Safety
 
