@@ -51,7 +51,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 >
 > The tracker uses **checklist entries** as its progress units. Some entries represent multiple individual issues when those issues form a single reading sequence or crossover block.
 >
-> Therefore, the checklist-entry count should **not** be interpreted as the total number of individual comic issues represented. The current data contains **5,477+ explicitly numbered issue references**, plus collected-edition/OGN rows whose underlying issues are not individually enumerated; this is intentionally shown as an issue-reference floor rather than a false exact unique-issue total.
+> Therefore, the checklist-entry count should **not** be interpreted as the total number of individual comic issues represented. The current data contains **5,480+ explicitly numbered issue references**, plus collected-edition/OGN rows whose underlying issues are not individually enumerated; this is intentionally shown as an issue-reference floor rather than a false exact unique-issue total.
 
 ---
 
@@ -60,7 +60,7 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | | Feature | Description |
 |---|---|---|
 | 📚 | **21 Chronological Volumes** | Follow the mutant timeline through major publishing eras. |
-| 🎯 | **597 Checklist Entries** | A broad completionist reading order covering mainline, side, and crossover material. |
+| 🎯 | **598 Checklist Entries** | A broad completionist reading order covering mainline, side, and crossover material. |
 | 🔀 | **Interleaved Crossovers** | Follow complicated events in a practical reading sequence. |
 | 🏷️ | **Context-Aware Labels** | Quickly identify main reading, optional material, guest appearances, specials, and other categories. |
 | 💾 | **Local Progress Tracking** | Mark entries as read and keep your progress automatically in your browser. |
@@ -80,10 +80,10 @@ From the original **1963 X-Men** through the modern era, the goal is simple:
 | **Universe** | Earth-616 |
 | **Time Period** | 1963 – Present |
 | **Volumes** | 21 chronological volumes |
-| **Checklist Entries** | 597 sequence units |
-| **Publication Checkpoint** | December 24, 2026 |
+| **Checklist Entries** | 598 sequence units |
+| **Publication Checkpoint** | December 31, 2026 |
 
-**Audit checkpoint:** December 24, 2026. Publications covered through December 23, 2026. Added [*X-Men* (2024) #43](https://prhcomics.com/book/?isbn=75960620920004311), placing #42–43 after the interleaved DNX finale, and [*X-Orcists* #2](https://prhcomics.com/book/?isbn=75960621451800211). [*Uncanny X-Men* (2024) #40](https://prhcomics.com/book/?isbn=75960620917004011) was already indexed; its verified on-sale date is December 23, not December 16. No additional alternate-reality companion, future issue, reprint, or duplicate printing was added. **597 checklist entries; 5,477+ explicitly numbered issue references (conservative floor).** The footer and splash both show 597 entries.
+**Audit checkpoint:** December 31, 2026. Publications covered through December 30, 2026. Added [*Jean Grey* #2](https://prhcomics.com/book/?isbn=75960621614700211) and [*Wolverine: Paradise* #3](https://prhcomics.com/book/?isbn=75960621351100311) to their existing core entries. Added [*Marvel Winter Break Special 2026* #1](https://prhcomics.com/book/?isbn=75960621797700111) as an optional companion entry for the pre-DNX Avengers vs. X-Men hockey story, leaving the interleaved event sequence intact. No new alternate-reality companion, future issue, reprint, or duplicate printing was added. **598 checklist entries; 5,480+ explicitly numbered issue references (conservative floor).** The footer and splash both show 598 entries.
 
 ### Progress & Data Safety
 
